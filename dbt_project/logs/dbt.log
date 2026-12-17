@@ -90008,3 +90008,1157 @@ having count(*) > 1
 [0m18:41:23.976335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b68b4667c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b68b4ad6e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b68b5d4b850>]}
 [0m18:41:23.976707 [debug] [MainThread]: Flushing usage events
 [0m18:41:24.225689 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:55:45.387375 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f52abd60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f4f41150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f3aedf90>]}
+
+
+============================== 14:55:45.390241 | 12f1cd8d-0b8d-48a9-b9e3-892b4701ecff ==============================
+[0m14:55:45.390241 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:55:45.390815 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'introspect': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'write_json': 'True', 'empty': 'False', 'printer_width': '80', 'log_format': 'default', 'hints_enabled': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'log_path': '/home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/logs', 'use_colors': 'True', 'warn_error': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'static_parser': 'True', 'cache_selected_only': 'False', 'profiles_dir': '.', 'indirect_selection': 'eager', 'fail_fast': 'False'}
+[0m14:55:45.690528 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f6de08e0>]}
+[0m14:55:45.754475 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f39eac50>]}
+[0m14:55:45.756796 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:55:45.843435 [debug] [MainThread]: checksum: 73d7c3293a1c8df18b7c186a415383c07a3c9951446c5b67be564be90ccf3065, vars: {}, profile: news_warehouse, target: dev, version: 1.12.8
+[0m14:55:45.981945 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:55:45.982507 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:55:45.982863 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:55:45.993429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83eb74d120>]}
+[0m14:55:46.145179 [debug] [MainThread]: Wrote artifact WritableManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/manifest.json
+[0m14:55:46.148354 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/semantic_manifest.json
+[0m14:55:46.159383 [debug] [MainThread]: Wrote artifact OsiDocument to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/osi_document.json
+[0m14:55:46.171406 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83eb620970>]}
+[0m14:55:46.172069 [info ] [MainThread]: Found 7 models, 8 data tests, 5 sources, 514 macros
+[0m14:55:46.172495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f604ca90>]}
+[0m14:55:46.174230 [info ] [MainThread]: 
+[0m14:55:46.174652 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:55:46.175001 [info ] [MainThread]: 
+[0m14:55:46.175595 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:55:46.180968 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m14:55:46.212688 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m14:55:46.213280 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m14:55:46.213651 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:55:46.225971 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m14:55:46.227351 [debug] [ThreadPool]: On list_warehouse: Close
+[0m14:55:46.228148 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m14:55:46.228696 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m14:55:46.235596 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m14:55:46.236006 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m14:55:46.236376 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:55:46.237282 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:55:46.238394 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m14:55:46.238772 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m14:55:46.239420 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m14:55:46.239793 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m14:55:46.240127 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m14:55:46.240735 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m14:55:46.241516 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m14:55:46.241901 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m14:55:46.242259 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m14:55:46.242756 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m14:55:46.243145 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m14:55:46.244667 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_warehouse_main, now list_warehouse_main)
+[0m14:55:46.249217 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m14:55:46.249630 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m14:55:46.249973 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:55:46.250703 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:55:46.251078 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m14:55:46.251469 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m14:55:46.254195 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m14:55:46.255548 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m14:55:46.256088 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m14:55:46.258033 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f6cc2f50>]}
+[0m14:55:46.258603 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:46.258968 [debug] [MainThread]: On master: BEGIN
+[0m14:55:46.259333 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:55:46.259994 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:55:46.260411 [debug] [MainThread]: On master: COMMIT
+[0m14:55:46.260765 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:46.261103 [debug] [MainThread]: On master: COMMIT
+[0m14:55:46.261611 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:55:46.261988 [debug] [MainThread]: On master: Close
+[0m14:55:46.266088 [debug] [Thread-1 (]: Began running node model.news_warehouse.dim_entity_summary
+[0m14:55:46.266629 [debug] [Thread-2 (]: Began running node model.news_warehouse.stg_articles
+[0m14:55:46.267231 [info ] [Thread-1 (]: 1 of 7 START sql table model main.dim_entity_summary ........................... [RUN]
+[0m14:55:46.267745 [debug] [Thread-3 (]: Began running node model.news_warehouse.stg_entities
+[0m14:55:46.268192 [debug] [Thread-4 (]: Began running node model.news_warehouse.stg_headlines
+[0m14:55:46.268745 [info ] [Thread-2 (]: 2 of 7 START sql view model main.stg_articles .................................. [RUN]
+[0m14:55:46.269364 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_warehouse_main, now model.news_warehouse.dim_entity_summary)
+[0m14:55:46.269909 [info ] [Thread-3 (]: 3 of 7 START sql view model main.stg_entities .................................. [RUN]
+[0m14:55:46.270498 [info ] [Thread-4 (]: 4 of 7 START sql view model main.stg_headlines ................................. [RUN]
+[0m14:55:46.271093 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.news_warehouse.stg_articles'
+[0m14:55:46.271564 [debug] [Thread-1 (]: Began compiling node model.news_warehouse.dim_entity_summary
+[0m14:55:46.272115 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.news_warehouse.stg_entities'
+[0m14:55:46.272691 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.news_warehouse.stg_headlines'
+[0m14:55:46.273111 [debug] [Thread-2 (]: Began compiling node model.news_warehouse.stg_articles
+[0m14:55:46.278897 [debug] [Thread-1 (]: Writing injected SQL for node "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.279411 [debug] [Thread-3 (]: Began compiling node model.news_warehouse.stg_entities
+[0m14:55:46.279856 [debug] [Thread-4 (]: Began compiling node model.news_warehouse.stg_headlines
+[0m14:55:46.281698 [debug] [Thread-2 (]: Writing injected SQL for node "model.news_warehouse.stg_articles"
+[0m14:55:46.284256 [debug] [Thread-3 (]: Writing injected SQL for node "model.news_warehouse.stg_entities"
+[0m14:55:46.287642 [debug] [Thread-4 (]: Writing injected SQL for node "model.news_warehouse.stg_headlines"
+[0m14:55:46.288306 [debug] [Thread-1 (]: Began executing node model.news_warehouse.dim_entity_summary
+[0m14:55:46.289624 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.290095 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+select database_name, type from duckdb_databases()
+[0m14:55:46.290591 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:55:46.291467 [debug] [Thread-3 (]: Began executing node model.news_warehouse.stg_entities
+[0m14:55:46.292027 [debug] [Thread-4 (]: Began executing node model.news_warehouse.stg_headlines
+[0m14:55:46.292501 [debug] [Thread-2 (]: Began executing node model.news_warehouse.stg_articles
+[0m14:55:46.293540 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.296086 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.296551 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:55:46.297784 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.349579 [debug] [Thread-3 (]: Writing runtime sql for node "model.news_warehouse.stg_entities"
+[0m14:55:46.350327 [debug] [Thread-2 (]: Writing runtime sql for node "model.news_warehouse.stg_articles"
+[0m14:55:46.352773 [debug] [Thread-4 (]: Writing runtime sql for node "model.news_warehouse.stg_headlines"
+[0m14:55:46.380300 [debug] [Thread-1 (]: Writing runtime sql for node "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.381374 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.382168 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: BEGIN
+[0m14:55:46.382770 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.383238 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:55:46.383734 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.384268 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.384717 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: BEGIN
+[0m14:55:46.385473 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: BEGIN
+[0m14:55:46.386003 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: BEGIN
+[0m14:55:46.386477 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.386904 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:55:46.387337 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:55:46.387908 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.388569 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.389040 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m14:55:46.389687 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_entities"} */
+
+  
+  create view "warehouse"."main"."stg_entities__dbt_tmp" as (
+    -- stg_entities.sql
+-- Mapping dim_entity and bridge_article_entity back to the 'stg_entities' expected by entity_trend.sql
+
+
+
+SELECT
+    de.entity_text as Entity_Name,
+    de.entity_label as Entity_Label,
+    bae.article_key as Headline_ID
+FROM "warehouse"."main"."dim_entity" de
+JOIN "warehouse"."main"."bridge_article_entity" bae ON de.entity_key = bae.entity_key
+  );
+
+[0m14:55:46.390145 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.390581 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.391046 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.391768 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+
+    
+
+    create  table
+      "warehouse"."main"."dim_entity_summary__dbt_tmp"
+  
+    
+    as (
+      -- dim_entity_summary.sql
+-- Mart model: entity frequency analysis with sentiment correlation.
+-- Shows which entities appear most and their average sentiment context.
+
+
+
+WITH entity_articles AS (
+    SELECT
+        de.entity_key,
+        de.entity_text,
+        de.entity_label,
+        fa.article_key,
+        fa.polarity,
+        fa.sentiment_label,
+        ds.source_name,
+        dd.full_date AS scrape_date
+    FROM bridge_article_entity bae
+    JOIN dim_entity de       ON bae.entity_key = de.entity_key
+    JOIN fact_articles fa     ON bae.article_key = fa.article_key
+    LEFT JOIN dim_source ds   ON fa.source_key = ds.source_key
+    LEFT JOIN dim_date dd     ON fa.date_key = dd.date_key
+)
+
+SELECT
+    entity_text,
+    entity_label,
+
+    -- Frequency
+    COUNT(DISTINCT article_key)                  AS article_count,
+    COUNT(DISTINCT source_name)                  AS source_count,
+    COUNT(DISTINCT scrape_date)                  AS days_active,
+
+    -- Sentiment correlation
+    ROUND(AVG(polarity), 4)                      AS avg_polarity,
+    ROUND(STDDEV(polarity), 4)                   AS stddev_polarity,
+
+    -- Sentiment distribution
+    COUNT(CASE WHEN polarity > 0.05  THEN 1 END) AS positive_mentions,
+    COUNT(CASE WHEN polarity < -0.05 THEN 1 END) AS negative_mentions,
+    COUNT(CASE WHEN polarity BETWEEN -0.05 AND 0.05 THEN 1 END) AS neutral_mentions,
+
+    -- Source spread
+    LISTAGG(DISTINCT source_name, ', ')           AS mentioned_in_sources,
+
+    -- Recency
+    MAX(scrape_date)                              AS last_seen,
+    MIN(scrape_date)                              AS first_seen
+
+FROM entity_articles
+GROUP BY entity_text, entity_label
+HAVING COUNT(DISTINCT article_key) >= 2
+ORDER BY article_count DESC
+    );
+    
+  
+[0m14:55:46.392338 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.392742 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.393243 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_headlines"} */
+
+  
+  create view "warehouse"."main"."stg_headlines__dbt_tmp" as (
+    -- stg_headlines.sql
+-- Mapping fact_articles to the 'stg_headlines' expected by marks/entity_trend.sql
+
+
+
+SELECT
+    fa.article_key as Headline_ID,
+    ds.source_name as Source_Name,
+    fa.translated_headline,
+    fa.polarity,
+    fa.sentiment_label,
+    dd.full_date as Date_Extracted
+FROM "warehouse"."main"."fact_articles" fa
+JOIN "warehouse"."main"."dim_date" dd ON fa.date_key = dd.date_key
+JOIN "warehouse"."main"."dim_source" ds ON fa.source_key = ds.source_key
+  );
+
+[0m14:55:46.393964 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_articles"} */
+
+  
+  create view "warehouse"."main"."stg_articles__dbt_tmp" as (
+    -- stg_articles.sql
+-- Staging model: joins fact_articles with dimension tables to produce
+-- a clean, denormalized view of all articles for downstream analytics.
+
+
+
+SELECT
+    fa.article_key,
+    fa.original_headline,
+    fa.translated_headline,
+    fa.polarity,
+    fa.sentiment_label,
+
+    -- Source dimension
+    ds.source_name,
+    ds.language_code,
+    ds.region,
+    ds.base_url,
+
+    -- Date dimension
+    dd.full_date       AS scrape_date,
+    dd.day,
+    dd.month,
+    dd.year,
+    dd.day_of_week,
+    dd.week_of_year,
+    dd.quarter,
+    dd.is_weekend,
+
+    -- Computed fields
+    LENGTH(fa.translated_headline) AS headline_length,
+    CASE
+        WHEN fa.polarity > 0.05  THEN 'positive'
+        WHEN fa.polarity < -0.05 THEN 'negative'
+        ELSE 'neutral'
+    END AS polarity_bucket
+
+FROM fact_articles fa
+LEFT JOIN dim_source ds ON fa.source_key = ds.source_key
+LEFT JOIN dim_date dd   ON fa.date_key = dd.date_key
+  );
+
+[0m14:55:46.400848 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.402899 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_entities"} */
+alter view "warehouse"."main"."stg_entities" rename to "stg_entities__dbt_backup"
+[0m14:55:46.402365 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.403867 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m14:55:46.404579 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.408754 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.416924 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_headlines"} */
+alter view "warehouse"."main"."stg_headlines" rename to "stg_headlines__dbt_backup"
+[0m14:55:46.418160 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.412294 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.416111 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.423166 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_articles"} */
+alter view "warehouse"."main"."stg_articles" rename to "stg_articles__dbt_backup"
+[0m14:55:46.424273 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m14:55:46.421358 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.422167 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_entities"} */
+alter view "warehouse"."main"."stg_entities__dbt_tmp" rename to "stg_entities"
+[0m14:55:46.431439 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m14:55:46.429032 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.437546 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_articles"} */
+alter view "warehouse"."main"."stg_articles__dbt_tmp" rename to "stg_articles"
+[0m14:55:46.438860 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.430014 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_headlines"} */
+alter view "warehouse"."main"."stg_headlines__dbt_tmp" rename to "stg_headlines"
+[0m14:55:46.445716 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m14:55:46.463216 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: COMMIT
+[0m14:55:46.468972 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.468195 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: COMMIT
+[0m14:55:46.475185 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.473944 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: COMMIT
+[0m14:55:46.473028 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: COMMIT
+[0m14:55:46.475910 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: COMMIT
+[0m14:55:46.476865 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.478679 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: COMMIT
+[0m14:55:46.483455 [debug] [Thread-3 (]: SQL status: OK in 0.007 seconds
+[0m14:55:46.493302 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.stg_entities"
+[0m14:55:46.494260 [debug] [Thread-2 (]: SQL status: OK in 0.016 seconds
+[0m14:55:46.494974 [debug] [Thread-4 (]: SQL status: OK in 0.016 seconds
+[0m14:55:46.495708 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_entities"} */
+
+      drop view if exists "warehouse"."main"."stg_entities__dbt_backup" cascade
+    
+[0m14:55:46.498195 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.stg_articles"
+[0m14:55:46.500859 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.stg_headlines"
+[0m14:55:46.502750 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.503286 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_articles"} */
+
+      drop view if exists "warehouse"."main"."stg_articles__dbt_backup" cascade
+    
+[0m14:55:46.503841 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.stg_headlines"} */
+
+      drop view if exists "warehouse"."main"."stg_headlines__dbt_backup" cascade
+    
+[0m14:55:46.506678 [debug] [Thread-3 (]: On model.news_warehouse.stg_entities: Close
+[0m14:55:46.507487 [debug] [Thread-1 (]: SQL status: OK in 0.114 seconds
+[0m14:55:46.509665 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m14:55:46.514333 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.514811 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m14:55:46.515380 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f6b7ba90>]}
+[0m14:55:46.516704 [debug] [Thread-2 (]: On model.news_warehouse.stg_articles: Close
+[0m14:55:46.517160 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'dim_entity_summary'
+  
+[0m14:55:46.518409 [debug] [Thread-4 (]: On model.news_warehouse.stg_headlines: Close
+[0m14:55:46.519153 [info ] [Thread-3 (]: 3 of 7 OK created sql view model main.stg_entities ............................. [[32mOK[0m in 0.24s]
+[0m14:55:46.519972 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83ec46c580>]}
+[0m14:55:46.520766 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83ec46d450>]}
+[0m14:55:46.521499 [debug] [Thread-3 (]: Finished running node model.news_warehouse.stg_entities
+[0m14:55:46.521923 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.522640 [info ] [Thread-2 (]: 2 of 7 OK created sql view model main.stg_articles ............................. [[32mOK[0m in 0.25s]
+[0m14:55:46.523340 [info ] [Thread-4 (]: 4 of 7 OK created sql view model main.stg_headlines ............................ [[32mOK[0m in 0.25s]
+[0m14:55:46.528394 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.528996 [debug] [Thread-2 (]: Finished running node model.news_warehouse.stg_articles
+[0m14:55:46.529597 [debug] [Thread-4 (]: Finished running node model.news_warehouse.stg_headlines
+[0m14:55:46.530038 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+alter table "warehouse"."main"."dim_entity_summary" rename to "dim_entity_summary__dbt_backup"
+[0m14:55:46.531192 [debug] [Thread-3 (]: Began running node model.news_warehouse.fct_daily_sentiment
+[0m14:55:46.531772 [debug] [Thread-2 (]: Began running node model.news_warehouse.entity_trend
+[0m14:55:46.532348 [info ] [Thread-3 (]: 5 of 7 START sql table model main.fct_daily_sentiment .......................... [RUN]
+[0m14:55:46.532844 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:55:46.533302 [debug] [Thread-4 (]: Began running node model.news_warehouse.weekly_source_comparison
+[0m14:55:46.533863 [info ] [Thread-2 (]: 6 of 7 START sql table model main.entity_trend ................................. [RUN]
+[0m14:55:46.534494 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.news_warehouse.stg_entities, now model.news_warehouse.fct_daily_sentiment)
+[0m14:55:46.537074 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.537677 [info ] [Thread-4 (]: 7 of 7 START sql table model main.weekly_source_comparison ..................... [RUN]
+[0m14:55:46.538293 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.news_warehouse.stg_articles, now model.news_warehouse.entity_trend)
+[0m14:55:46.538765 [debug] [Thread-3 (]: Began compiling node model.news_warehouse.fct_daily_sentiment
+[0m14:55:46.539245 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+alter table "warehouse"."main"."dim_entity_summary__dbt_tmp" rename to "dim_entity_summary"
+[0m14:55:46.539786 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.news_warehouse.stg_headlines, now model.news_warehouse.weekly_source_comparison)
+[0m14:55:46.540259 [debug] [Thread-2 (]: Began compiling node model.news_warehouse.entity_trend
+[0m14:55:46.542663 [debug] [Thread-3 (]: Writing injected SQL for node "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.543346 [debug] [Thread-4 (]: Began compiling node model.news_warehouse.weekly_source_comparison
+[0m14:55:46.545722 [debug] [Thread-2 (]: Writing injected SQL for node "model.news_warehouse.entity_trend"
+[0m14:55:46.546259 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.548533 [debug] [Thread-4 (]: Writing injected SQL for node "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.549232 [debug] [Thread-3 (]: Began executing node model.news_warehouse.fct_daily_sentiment
+[0m14:55:46.556322 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: COMMIT
+[0m14:55:46.557051 [debug] [Thread-2 (]: Began executing node model.news_warehouse.entity_trend
+[0m14:55:46.560924 [debug] [Thread-3 (]: Writing runtime sql for node "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.561528 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.562009 [debug] [Thread-4 (]: Began executing node model.news_warehouse.weekly_source_comparison
+[0m14:55:46.565716 [debug] [Thread-2 (]: Writing runtime sql for node "model.news_warehouse.entity_trend"
+[0m14:55:46.566347 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: COMMIT
+[0m14:55:46.569979 [debug] [Thread-4 (]: Writing runtime sql for node "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.570537 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.571538 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: BEGIN
+[0m14:55:46.572195 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:55:46.573143 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.573696 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: BEGIN
+[0m14:55:46.574156 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:55:46.574634 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.575114 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.575918 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: BEGIN
+[0m14:55:46.576469 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.576914 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.577340 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m14:55:46.577780 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:55:46.578278 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.fct_daily_sentiment"} */
+
+    
+
+    create  table
+      "warehouse"."main"."fct_daily_sentiment__dbt_tmp"
+  
+    
+    as (
+      -- fct_daily_sentiment.sql
+-- Mart model: daily sentiment aggregation by source.
+-- Powers the dashboard trend charts and weekly/monthly reports.
+
+
+
+SELECT
+    sa.scrape_date,
+    sa.source_name,
+    sa.region,
+    sa.language_code,
+
+    -- Measures
+    COUNT(*)                                    AS headline_count,
+    ROUND(AVG(sa.polarity), 4)                  AS avg_polarity,
+    ROUND(STDDEV(sa.polarity), 4)               AS stddev_polarity,
+    ROUND(MEDIAN(sa.polarity), 4)               AS median_polarity,
+    MIN(sa.polarity)                            AS min_polarity,
+    MAX(sa.polarity)                            AS max_polarity,
+
+    -- Sentiment distribution
+    COUNT(CASE WHEN sa.polarity_bucket = 'positive' THEN 1 END) AS positive_count,
+    COUNT(CASE WHEN sa.polarity_bucket = 'neutral'  THEN 1 END) AS neutral_count,
+    COUNT(CASE WHEN sa.polarity_bucket = 'negative' THEN 1 END) AS negative_count,
+
+    -- Percentages
+    ROUND(COUNT(CASE WHEN sa.polarity_bucket = 'positive' THEN 1 END) * 100.0 / COUNT(*), 1) AS positive_pct,
+    ROUND(COUNT(CASE WHEN sa.polarity_bucket = 'negative' THEN 1 END) * 100.0 / COUNT(*), 1) AS negative_pct,
+
+    -- Date dimensions
+    sa.day_of_week,
+    sa.week_of_year,
+    sa.month,
+    sa.year,
+    sa.quarter,
+    sa.is_weekend
+
+FROM "warehouse"."main"."stg_articles" sa
+WHERE sa.scrape_date IS NOT NULL
+GROUP BY
+    sa.scrape_date, sa.source_name, sa.region, sa.language_code,
+    sa.day_of_week, sa.week_of_year, sa.month, sa.year, sa.quarter, sa.is_weekend
+ORDER BY sa.scrape_date DESC, sa.source_name
+    );
+    
+  
+[0m14:55:46.578755 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.580722 [debug] [Thread-1 (]: Using duckdb connection "model.news_warehouse.dim_entity_summary"
+[0m14:55:46.581689 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m14:55:46.582131 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.entity_trend"} */
+
+    
+
+    create  table
+      "warehouse"."main"."entity_trend__dbt_tmp"
+  
+    
+    as (
+      
+
+WITH entity_weekly AS (
+    SELECT
+        e.Entity_Name,
+        e.Entity_Label,
+        DATE_TRUNC('week', CAST(h.Date_Extracted AS DATE)) AS week_start,
+        COUNT(*) as mention_count
+    FROM "warehouse"."main"."stg_entities" e
+    JOIN "warehouse"."main"."stg_headlines" h ON e.Headline_ID = h.Headline_ID
+    GROUP BY e.Entity_Name, e.Entity_Label, DATE_TRUNC('week', CAST(h.Date_Extracted AS DATE))
+)
+
+SELECT
+    curr.Entity_Name,
+    curr.Entity_Label,
+    curr.week_start,
+    curr.mention_count as current_mentions,
+    COALESCE(prev.mention_count, 0) as previous_mentions,
+    (curr.mention_count - COALESCE(prev.mention_count, 0)) as mention_diff
+FROM entity_weekly curr
+LEFT JOIN entity_weekly prev 
+    ON curr.Entity_Name = prev.Entity_Name
+    AND curr.week_start = prev.week_start + INTERVAL 7 DAY
+ORDER BY curr.week_start DESC, curr.mention_count DESC
+    );
+    
+  
+[0m14:55:46.582709 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.dim_entity_summary"} */
+
+      drop table if exists "warehouse"."main"."dim_entity_summary__dbt_backup" cascade
+    
+[0m14:55:46.583486 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.584674 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.weekly_source_comparison"} */
+
+    
+
+    create  table
+      "warehouse"."main"."weekly_source_comparison__dbt_tmp"
+  
+    
+    as (
+      
+
+WITH weekly_stats AS (
+    SELECT
+        Source_Name,
+        DATE_TRUNC('week', CAST(Date_Extracted AS DATE)) AS week_start,
+        COUNT(*) as headline_count,
+        AVG(Polarity) as avg_sentiment
+    FROM "warehouse"."main"."stg_headlines"
+    GROUP BY Source_Name, DATE_TRUNC('week', CAST(Date_Extracted AS DATE))
+)
+
+SELECT
+    curr.Source_Name,
+    curr.week_start,
+    curr.headline_count,
+    curr.avg_sentiment as current_sentiment,
+    prev.avg_sentiment as previous_sentiment,
+    (curr.avg_sentiment - prev.avg_sentiment) as sentiment_shift
+FROM weekly_stats curr
+LEFT JOIN weekly_stats prev 
+    ON curr.Source_Name = prev.Source_Name
+    AND curr.week_start = prev.week_start + INTERVAL 7 DAY
+ORDER BY curr.week_start DESC, curr.Source_Name
+    );
+    
+  
+[0m14:55:46.591002 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m14:55:46.593318 [debug] [Thread-1 (]: On model.news_warehouse.dim_entity_summary: Close
+[0m14:55:46.594859 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f3b5e5c0>]}
+[0m14:55:46.597831 [info ] [Thread-1 (]: 1 of 7 OK created sql table model main.dim_entity_summary ...................... [[32mOK[0m in 0.33s]
+[0m14:55:46.599841 [debug] [Thread-4 (]: SQL status: OK in 0.014 seconds
+[0m14:55:46.602519 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.603218 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.weekly_source_comparison"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'weekly_source_comparison'
+  
+[0m14:55:46.600794 [debug] [Thread-1 (]: Finished running node model.news_warehouse.dim_entity_summary
+[0m14:55:46.603903 [debug] [Thread-3 (]: SQL status: OK in 0.022 seconds
+[0m14:55:46.605940 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.606519 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.fct_daily_sentiment"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'fct_daily_sentiment'
+  
+[0m14:55:46.608346 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.607161 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.611959 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.612649 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.fct_daily_sentiment"} */
+alter table "warehouse"."main"."fct_daily_sentiment" rename to "fct_daily_sentiment__dbt_backup"
+[0m14:55:46.616410 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.617243 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.weekly_source_comparison"} */
+alter table "warehouse"."main"."weekly_source_comparison" rename to "weekly_source_comparison__dbt_backup"
+[0m14:55:46.617934 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.618461 [debug] [Thread-2 (]: SQL status: OK in 0.034 seconds
+[0m14:55:46.620614 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.621107 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.623298 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.623771 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.fct_daily_sentiment"} */
+alter table "warehouse"."main"."fct_daily_sentiment__dbt_tmp" rename to "fct_daily_sentiment"
+[0m14:55:46.625819 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.626306 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.entity_trend"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'entity_trend'
+  
+[0m14:55:46.626926 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.weekly_source_comparison"} */
+alter table "warehouse"."main"."weekly_source_comparison__dbt_tmp" rename to "weekly_source_comparison"
+[0m14:55:46.627463 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.629993 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: COMMIT
+[0m14:55:46.630509 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.630938 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.631406 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m14:55:46.631813 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: COMMIT
+[0m14:55:46.634111 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: COMMIT
+[0m14:55:46.636782 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.637277 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.637748 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.638176 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.entity_trend"} */
+alter table "warehouse"."main"."entity_trend" rename to "entity_trend__dbt_backup"
+[0m14:55:46.638634 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: COMMIT
+[0m14:55:46.640434 [debug] [Thread-3 (]: Using duckdb connection "model.news_warehouse.fct_daily_sentiment"
+[0m14:55:46.641112 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.fct_daily_sentiment"} */
+
+      drop table if exists "warehouse"."main"."fct_daily_sentiment__dbt_backup" cascade
+    
+[0m14:55:46.641676 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.642215 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.644288 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.644732 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m14:55:46.646376 [debug] [Thread-4 (]: Using duckdb connection "model.news_warehouse.weekly_source_comparison"
+[0m14:55:46.646838 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.entity_trend"} */
+alter table "warehouse"."main"."entity_trend__dbt_tmp" rename to "entity_trend"
+[0m14:55:46.648244 [debug] [Thread-3 (]: On model.news_warehouse.fct_daily_sentiment: Close
+[0m14:55:46.648711 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.weekly_source_comparison"} */
+
+      drop table if exists "warehouse"."main"."weekly_source_comparison__dbt_backup" cascade
+    
+[0m14:55:46.649742 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83ea1edc60>]}
+[0m14:55:46.650923 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m14:55:46.651395 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m14:55:46.653593 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: COMMIT
+[0m14:55:46.650576 [info ] [Thread-3 (]: 5 of 7 OK created sql table model main.fct_daily_sentiment ..................... [[32mOK[0m in 0.12s]
+[0m14:55:46.655005 [debug] [Thread-4 (]: On model.news_warehouse.weekly_source_comparison: Close
+[0m14:55:46.655478 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.656091 [debug] [Thread-3 (]: Finished running node model.news_warehouse.fct_daily_sentiment
+[0m14:55:46.656827 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83ea1ecaf0>]}
+[0m14:55:46.657259 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: COMMIT
+[0m14:55:46.658118 [info ] [Thread-4 (]: 7 of 7 OK created sql table model main.weekly_source_comparison ................ [[32mOK[0m in 0.12s]
+[0m14:55:46.658974 [debug] [Thread-4 (]: Finished running node model.news_warehouse.weekly_source_comparison
+[0m14:55:46.662890 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m14:55:46.664768 [debug] [Thread-2 (]: Using duckdb connection "model.news_warehouse.entity_trend"
+[0m14:55:46.665216 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "model.news_warehouse.entity_trend"} */
+
+      drop table if exists "warehouse"."main"."entity_trend__dbt_backup" cascade
+    
+[0m14:55:46.666332 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m14:55:46.667644 [debug] [Thread-2 (]: On model.news_warehouse.entity_trend: Close
+[0m14:55:46.668331 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '12f1cd8d-0b8d-48a9-b9e3-892b4701ecff', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f3ba79d0>]}
+[0m14:55:46.669012 [info ] [Thread-2 (]: 6 of 7 OK created sql table model main.entity_trend ............................ [[32mOK[0m in 0.13s]
+[0m14:55:46.669601 [debug] [Thread-2 (]: Finished running node model.news_warehouse.entity_trend
+[0m14:55:46.671227 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:46.671624 [debug] [MainThread]: On master: BEGIN
+[0m14:55:46.671966 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:55:46.672615 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:55:46.672997 [debug] [MainThread]: On master: COMMIT
+[0m14:55:46.673413 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:46.673753 [debug] [MainThread]: On master: COMMIT
+[0m14:55:46.674310 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:55:46.674698 [debug] [MainThread]: On master: Close
+[0m14:55:46.675175 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:55:46.675548 [debug] [MainThread]: Connection 'model.news_warehouse.dim_entity_summary' was properly closed.
+[0m14:55:46.675865 [debug] [MainThread]: Connection 'model.news_warehouse.entity_trend' was properly closed.
+[0m14:55:46.676174 [debug] [MainThread]: Connection 'model.news_warehouse.fct_daily_sentiment' was properly closed.
+[0m14:55:46.676525 [debug] [MainThread]: Connection 'model.news_warehouse.weekly_source_comparison' was properly closed.
+[0m14:55:46.676962 [info ] [MainThread]: 
+[0m14:55:46.677377 [info ] [MainThread]: Finished running 4 table models, 3 view models in 0 hours 0 minutes and 0.50 seconds (0.50s).
+[0m14:55:46.678581 [debug] [MainThread]: Command end result
+[0m14:55:46.714278 [debug] [MainThread]: Wrote artifact WritableManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/manifest.json
+[0m14:55:46.717549 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/semantic_manifest.json
+[0m14:55:46.720616 [debug] [MainThread]: Wrote artifact OsiDocument to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/osi_document.json
+[0m14:55:46.728769 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/run_results.json
+[0m14:55:46.729303 [info ] [MainThread]: 
+[0m14:55:46.729784 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:55:46.730173 [info ] [MainThread]: 
+[0m14:55:46.730584 [info ] [MainThread]: Done. PASS=7 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=7
+[0m14:55:46.731576 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.4203199, "process_in_blocks": "0", "process_kernel_time": 0.22807, "process_mem_max_rss": "270756", "process_out_blocks": "10280", "process_user_time": 2.849882}
+[0m14:55:46.732120 [debug] [MainThread]: Command `dbt run` succeeded at 14:55:46.732037 after 1.42 seconds
+[0m14:55:46.732589 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f52abd60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f39eac50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f83f5eb1390>]}
+[0m14:55:46.733049 [debug] [MainThread]: Flushing usage events
+[0m14:55:46.888480 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:55:48.588698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0591cb3c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f05919a7700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f05906720b0>]}
+
+
+============================== 14:55:48.591480 | 6877db87-ec26-4002-8872-188d2d384008 ==============================
+[0m14:55:48.591480 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:55:48.592107 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'profiles_dir': '.', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'quiet': 'False', 'log_path': '/home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/logs', 'write_json': 'True', 'introspect': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'empty': 'None', 'debug': 'False', 'static_parser': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'invocation_command': 'dbt test --profiles-dir .', 'log_cache_events': 'False', 'partial_parse': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'warn_error': 'None'}
+[0m14:55:48.892076 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0593830d00>]}
+[0m14:55:48.953257 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f05905aa080>]}
+[0m14:55:48.955541 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:55:49.043147 [debug] [MainThread]: checksum: 73d7c3293a1c8df18b7c186a415383c07a3c9951446c5b67be564be90ccf3065, vars: {}, profile: news_warehouse, target: dev, version: 1.12.8
+[0m14:55:49.185478 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:55:49.186080 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:55:49.186506 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:55:49.197621 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f058813a8c0>]}
+[0m14:55:49.352090 [debug] [MainThread]: Wrote artifact WritableManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/manifest.json
+[0m14:55:49.355411 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/semantic_manifest.json
+[0m14:55:49.366649 [debug] [MainThread]: Wrote artifact OsiDocument to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/osi_document.json
+[0m14:55:49.382645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0588139570>]}
+[0m14:55:49.383382 [info ] [MainThread]: Found 7 models, 8 data tests, 5 sources, 514 macros
+[0m14:55:49.383916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f05881394e0>]}
+[0m14:55:49.385974 [info ] [MainThread]: 
+[0m14:55:49.386486 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:55:49.386881 [info ] [MainThread]: 
+[0m14:55:49.387542 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:55:49.393180 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m14:55:49.423627 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m14:55:49.424182 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m14:55:49.424548 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:55:49.436382 [debug] [ThreadPool]: SQL status: OK in 0.012 seconds
+[0m14:55:49.436911 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m14:55:49.437307 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m14:55:49.440497 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:55:49.441986 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m14:55:49.442567 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m14:55:49.444618 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6877db87-ec26-4002-8872-188d2d384008', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0588ab9360>]}
+[0m14:55:49.445182 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:49.445564 [debug] [MainThread]: On master: BEGIN
+[0m14:55:49.445904 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:55:49.446528 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:55:49.446921 [debug] [MainThread]: On master: COMMIT
+[0m14:55:49.447308 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:49.447654 [debug] [MainThread]: On master: COMMIT
+[0m14:55:49.448170 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:55:49.448581 [debug] [MainThread]: On master: Close
+[0m14:55:49.451491 [debug] [Thread-1 (]: Began running node test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88
+[0m14:55:49.451960 [debug] [Thread-2 (]: Began running node test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb
+[0m14:55:49.452460 [debug] [Thread-3 (]: Began running node test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da
+[0m14:55:49.452906 [debug] [Thread-4 (]: Began running node test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093
+[0m14:55:49.453347 [info ] [Thread-1 (]: 1 of 8 START test not_null_dim_entity_summary_article_count .................... [RUN]
+[0m14:55:49.453857 [info ] [Thread-2 (]: 2 of 8 START test not_null_dim_entity_summary_entity_text ...................... [RUN]
+[0m14:55:49.454363 [info ] [Thread-3 (]: 3 of 8 START test not_null_fct_daily_sentiment_headline_count .................. [RUN]
+[0m14:55:49.454839 [info ] [Thread-4 (]: 4 of 8 START test not_null_fct_daily_sentiment_scrape_date ..................... [RUN]
+[0m14:55:49.455417 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_warehouse_main, now test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88)
+[0m14:55:49.455973 [debug] [Thread-2 (]: Acquiring new duckdb connection 'test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb'
+[0m14:55:49.456531 [debug] [Thread-3 (]: Acquiring new duckdb connection 'test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da'
+[0m14:55:49.457050 [debug] [Thread-4 (]: Acquiring new duckdb connection 'test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093'
+[0m14:55:49.457567 [debug] [Thread-1 (]: Began compiling node test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88
+[0m14:55:49.457984 [debug] [Thread-2 (]: Began compiling node test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb
+[0m14:55:49.458416 [debug] [Thread-3 (]: Began compiling node test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da
+[0m14:55:49.458814 [debug] [Thread-4 (]: Began compiling node test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093
+[0m14:55:49.476689 [debug] [Thread-1 (]: Writing injected SQL for node "test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88"
+[0m14:55:49.483161 [debug] [Thread-2 (]: Writing injected SQL for node "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"
+[0m14:55:49.489294 [debug] [Thread-3 (]: Writing injected SQL for node "test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da"
+[0m14:55:49.495667 [debug] [Thread-4 (]: Writing injected SQL for node "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"
+[0m14:55:49.496731 [debug] [Thread-2 (]: Began executing node test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb
+[0m14:55:49.497822 [debug] [Thread-2 (]: Using duckdb connection "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"
+[0m14:55:49.498317 [debug] [Thread-2 (]: On test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"} */
+select database_name, type from duckdb_databases()
+[0m14:55:49.498784 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:55:49.499276 [debug] [Thread-1 (]: Began executing node test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88
+[0m14:55:49.500056 [debug] [Thread-4 (]: Began executing node test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093
+[0m14:55:49.501276 [debug] [Thread-3 (]: Began executing node test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da
+[0m14:55:49.501771 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m14:55:49.504385 [debug] [Thread-4 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"
+[0m14:55:49.504826 [debug] [Thread-4 (]: On test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:55:49.505239 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:55:49.506560 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.533877 [debug] [Thread-1 (]: Writing runtime sql for node "test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88"
+[0m14:55:49.532763 [debug] [Thread-4 (]: Writing runtime sql for node "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"
+[0m14:55:49.535595 [debug] [Thread-2 (]: Writing runtime sql for node "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"
+[0m14:55:49.537149 [debug] [Thread-3 (]: Writing runtime sql for node "test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da"
+[0m14:55:49.538008 [debug] [Thread-1 (]: Using duckdb connection "test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88"
+[0m14:55:49.538713 [debug] [Thread-2 (]: Using duckdb connection "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"
+[0m14:55:49.539177 [debug] [Thread-1 (]: On test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88: BEGIN
+[0m14:55:49.539706 [debug] [Thread-4 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"
+[0m14:55:49.540184 [debug] [Thread-2 (]: On test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb: BEGIN
+[0m14:55:49.540678 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:55:49.541118 [debug] [Thread-3 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da"
+[0m14:55:49.541579 [debug] [Thread-4 (]: On test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093: BEGIN
+[0m14:55:49.542479 [debug] [Thread-3 (]: On test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da: BEGIN
+[0m14:55:49.542992 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:55:49.543442 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.543958 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:55:49.544455 [debug] [Thread-1 (]: Using duckdb connection "test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88"
+[0m14:55:49.544900 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.545307 [debug] [Thread-2 (]: Using duckdb connection "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"
+[0m14:55:49.545971 [debug] [Thread-1 (]: On test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select article_count
+from "warehouse"."main"."dim_entity_summary"
+where article_count is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.546472 [debug] [Thread-4 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"
+[0m14:55:49.546892 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m14:55:49.547337 [debug] [Thread-2 (]: On test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select entity_text
+from "warehouse"."main"."dim_entity_summary"
+where entity_text is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.547933 [debug] [Thread-4 (]: On test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select scrape_date
+from "warehouse"."main"."fct_daily_sentiment"
+where scrape_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.548445 [debug] [Thread-3 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da"
+[0m14:55:49.548928 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.549696 [debug] [Thread-3 (]: On test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select headline_count
+from "warehouse"."main"."fct_daily_sentiment"
+where headline_count is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.550256 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.550728 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.555273 [debug] [Thread-1 (]: On test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88: ROLLBACK
+[0m14:55:49.556909 [debug] [Thread-2 (]: On test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb: ROLLBACK
+[0m14:55:49.557521 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m14:55:49.558883 [debug] [Thread-4 (]: On test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093: ROLLBACK
+[0m14:55:49.559373 [debug] [Thread-1 (]: On test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88: Close
+[0m14:55:49.561672 [debug] [Thread-3 (]: On test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da: ROLLBACK
+[0m14:55:49.562112 [debug] [Thread-2 (]: On test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb: Close
+[0m14:55:49.562543 [debug] [Thread-4 (]: On test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093: Close
+[0m14:55:49.560510 [info ] [Thread-1 (]: 1 of 8 PASS not_null_dim_entity_summary_article_count .......................... [[32mPASS[0m in 0.11s]
+[0m14:55:49.563531 [info ] [Thread-2 (]: 2 of 8 PASS not_null_dim_entity_summary_entity_text ............................ [[32mPASS[0m in 0.11s]
+[0m14:55:49.564003 [debug] [Thread-3 (]: On test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da: Close
+[0m14:55:49.564684 [debug] [Thread-1 (]: Finished running node test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88
+[0m14:55:49.565306 [info ] [Thread-4 (]: 4 of 8 PASS not_null_fct_daily_sentiment_scrape_date ........................... [[32mPASS[0m in 0.11s]
+[0m14:55:49.565944 [debug] [Thread-2 (]: Finished running node test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb
+[0m14:55:49.566590 [info ] [Thread-3 (]: 3 of 8 PASS not_null_fct_daily_sentiment_headline_count ........................ [[32mPASS[0m in 0.11s]
+[0m14:55:49.567148 [debug] [Thread-1 (]: Began running node test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77
+[0m14:55:49.567838 [debug] [Thread-4 (]: Finished running node test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093
+[0m14:55:49.568331 [debug] [Thread-2 (]: Began running node test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da
+[0m14:55:49.568949 [debug] [Thread-3 (]: Finished running node test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da
+[0m14:55:49.569430 [info ] [Thread-1 (]: 5 of 8 START test not_null_fct_daily_sentiment_source_name ..................... [RUN]
+[0m14:55:49.569941 [debug] [Thread-4 (]: Began running node test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c
+[0m14:55:49.570506 [info ] [Thread-2 (]: 6 of 8 START test not_null_stg_articles_article_key ............................ [RUN]
+[0m14:55:49.571094 [debug] [Thread-3 (]: Began running node test.news_warehouse.unique_stg_articles_article_key.691d01e603
+[0m14:55:49.571724 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.news_warehouse.not_null_dim_entity_summary_article_count.e113c5cc88, now test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77)
+[0m14:55:49.572185 [info ] [Thread-4 (]: 7 of 8 START test not_null_stg_articles_translated_headline .................... [RUN]
+[0m14:55:49.572769 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.news_warehouse.not_null_dim_entity_summary_entity_text.e9b5760dbb, now test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da)
+[0m14:55:49.573245 [info ] [Thread-3 (]: 8 of 8 START test unique_stg_articles_article_key .............................. [RUN]
+[0m14:55:49.573752 [debug] [Thread-1 (]: Began compiling node test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77
+[0m14:55:49.574282 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.news_warehouse.not_null_fct_daily_sentiment_scrape_date.b09ab12093, now test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c)
+[0m14:55:49.574717 [debug] [Thread-2 (]: Began compiling node test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da
+[0m14:55:49.575186 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.news_warehouse.not_null_fct_daily_sentiment_headline_count.8aa7f0a6da, now test.news_warehouse.unique_stg_articles_article_key.691d01e603)
+[0m14:55:49.582394 [debug] [Thread-1 (]: Writing injected SQL for node "test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77"
+[0m14:55:49.582885 [debug] [Thread-4 (]: Began compiling node test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c
+[0m14:55:49.589512 [debug] [Thread-2 (]: Writing injected SQL for node "test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da"
+[0m14:55:49.589995 [debug] [Thread-3 (]: Began compiling node test.news_warehouse.unique_stg_articles_article_key.691d01e603
+[0m14:55:49.596963 [debug] [Thread-4 (]: Writing injected SQL for node "test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c"
+[0m14:55:49.605284 [debug] [Thread-3 (]: Writing injected SQL for node "test.news_warehouse.unique_stg_articles_article_key.691d01e603"
+[0m14:55:49.605837 [debug] [Thread-1 (]: Began executing node test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77
+[0m14:55:49.606606 [debug] [Thread-2 (]: Began executing node test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da
+[0m14:55:49.608813 [debug] [Thread-1 (]: Writing runtime sql for node "test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77"
+[0m14:55:49.609412 [debug] [Thread-4 (]: Began executing node test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c
+[0m14:55:49.611574 [debug] [Thread-2 (]: Writing runtime sql for node "test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da"
+[0m14:55:49.612095 [debug] [Thread-3 (]: Began executing node test.news_warehouse.unique_stg_articles_article_key.691d01e603
+[0m14:55:49.614217 [debug] [Thread-4 (]: Writing runtime sql for node "test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c"
+[0m14:55:49.614947 [debug] [Thread-1 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77"
+[0m14:55:49.617027 [debug] [Thread-3 (]: Writing runtime sql for node "test.news_warehouse.unique_stg_articles_article_key.691d01e603"
+[0m14:55:49.617745 [debug] [Thread-2 (]: Using duckdb connection "test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da"
+[0m14:55:49.618221 [debug] [Thread-1 (]: On test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77: BEGIN
+[0m14:55:49.618843 [debug] [Thread-2 (]: On test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da: BEGIN
+[0m14:55:49.619335 [debug] [Thread-4 (]: Using duckdb connection "test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c"
+[0m14:55:49.619779 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:55:49.620296 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:55:49.620785 [debug] [Thread-3 (]: Using duckdb connection "test.news_warehouse.unique_stg_articles_article_key.691d01e603"
+[0m14:55:49.621187 [debug] [Thread-4 (]: On test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c: BEGIN
+[0m14:55:49.622222 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m14:55:49.622686 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m14:55:49.623104 [debug] [Thread-3 (]: On test.news_warehouse.unique_stg_articles_article_key.691d01e603: BEGIN
+[0m14:55:49.623560 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:55:49.623986 [debug] [Thread-2 (]: Using duckdb connection "test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da"
+[0m14:55:49.624440 [debug] [Thread-1 (]: Using duckdb connection "test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77"
+[0m14:55:49.624859 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:55:49.625463 [debug] [Thread-2 (]: On test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select article_key
+from "warehouse"."main"."stg_articles"
+where article_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.625960 [debug] [Thread-1 (]: On test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select source_name
+from "warehouse"."main"."fct_daily_sentiment"
+where source_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.626447 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m14:55:49.628006 [debug] [Thread-4 (]: Using duckdb connection "test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c"
+[0m14:55:49.627354 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m14:55:49.628463 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:55:49.628951 [debug] [Thread-4 (]: On test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select translated_headline
+from "warehouse"."main"."stg_articles"
+where translated_headline is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.629456 [debug] [Thread-3 (]: Using duckdb connection "test.news_warehouse.unique_stg_articles_article_key.691d01e603"
+[0m14:55:49.629884 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m14:55:49.631691 [debug] [Thread-1 (]: On test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77: ROLLBACK
+[0m14:55:49.632171 [debug] [Thread-3 (]: On test.news_warehouse.unique_stg_articles_article_key.691d01e603: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "news_warehouse", "target_name": "dev", "node_id": "test.news_warehouse.unique_stg_articles_article_key.691d01e603"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    article_key as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."stg_articles"
+where article_key is not null
+group by article_key
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:55:49.632700 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m14:55:49.634159 [debug] [Thread-2 (]: On test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da: ROLLBACK
+[0m14:55:49.634834 [debug] [Thread-1 (]: On test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77: Close
+[0m14:55:49.636567 [debug] [Thread-4 (]: On test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c: ROLLBACK
+[0m14:55:49.638274 [debug] [Thread-2 (]: On test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da: Close
+[0m14:55:49.637626 [info ] [Thread-1 (]: 5 of 8 PASS not_null_fct_daily_sentiment_source_name ........................... [[32mPASS[0m in 0.07s]
+[0m14:55:49.639867 [debug] [Thread-4 (]: On test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c: Close
+[0m14:55:49.640498 [debug] [Thread-1 (]: Finished running node test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77
+[0m14:55:49.639468 [info ] [Thread-2 (]: 6 of 8 PASS not_null_stg_articles_article_key .................................. [[32mPASS[0m in 0.07s]
+[0m14:55:49.641064 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m14:55:49.641968 [info ] [Thread-4 (]: 7 of 8 PASS not_null_stg_articles_translated_headline .......................... [[32mPASS[0m in 0.07s]
+[0m14:55:49.642628 [debug] [Thread-2 (]: Finished running node test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da
+[0m14:55:49.643316 [debug] [Thread-4 (]: Finished running node test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c
+[0m14:55:49.644648 [debug] [Thread-3 (]: On test.news_warehouse.unique_stg_articles_article_key.691d01e603: ROLLBACK
+[0m14:55:49.645503 [debug] [Thread-3 (]: On test.news_warehouse.unique_stg_articles_article_key.691d01e603: Close
+[0m14:55:49.646161 [info ] [Thread-3 (]: 8 of 8 PASS unique_stg_articles_article_key .................................... [[32mPASS[0m in 0.07s]
+[0m14:55:49.646800 [debug] [Thread-3 (]: Finished running node test.news_warehouse.unique_stg_articles_article_key.691d01e603
+[0m14:55:49.648080 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:49.648555 [debug] [MainThread]: On master: BEGIN
+[0m14:55:49.648914 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:55:49.649585 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:55:49.649977 [debug] [MainThread]: On master: COMMIT
+[0m14:55:49.650375 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:55:49.650721 [debug] [MainThread]: On master: COMMIT
+[0m14:55:49.651255 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:55:49.651639 [debug] [MainThread]: On master: Close
+[0m14:55:49.652114 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:55:49.652488 [debug] [MainThread]: Connection 'test.news_warehouse.not_null_fct_daily_sentiment_source_name.3bd2b89b77' was properly closed.
+[0m14:55:49.652823 [debug] [MainThread]: Connection 'test.news_warehouse.not_null_stg_articles_article_key.db8c6d35da' was properly closed.
+[0m14:55:49.653133 [debug] [MainThread]: Connection 'test.news_warehouse.unique_stg_articles_article_key.691d01e603' was properly closed.
+[0m14:55:49.653489 [debug] [MainThread]: Connection 'test.news_warehouse.not_null_stg_articles_translated_headline.e4edbf669c' was properly closed.
+[0m14:55:49.653873 [info ] [MainThread]: 
+[0m14:55:49.654313 [info ] [MainThread]: Finished running 8 data tests in 0 hours 0 minutes and 0.27 seconds (0.27s).
+[0m14:55:49.655652 [debug] [MainThread]: Command end result
+[0m14:55:49.778397 [debug] [MainThread]: Wrote artifact WritableManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/manifest.json
+[0m14:55:49.781913 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/semantic_manifest.json
+[0m14:55:49.784997 [debug] [MainThread]: Wrote artifact OsiDocument to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/osi_document.json
+[0m14:55:49.793564 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/runner/work/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/Multilingual-News-Sentiment-Entity-Analysis-Pipeline/dbt_project/target/run_results.json
+[0m14:55:49.794073 [info ] [MainThread]: 
+[0m14:55:49.794597 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:55:49.795021 [info ] [MainThread]: 
+[0m14:55:49.795487 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8
+[0m14:55:49.796503 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.2843068, "process_in_blocks": "0", "process_kernel_time": 0.187079, "process_mem_max_rss": "191500", "process_out_blocks": "2960", "process_user_time": 2.361}
+[0m14:55:49.797061 [debug] [MainThread]: Command `dbt test` succeeded at 14:55:49.796970 after 1.28 seconds
+[0m14:55:49.797598 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0591cb3c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f059193fa60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0592a10790>]}
+[0m14:55:49.798055 [debug] [MainThread]: Flushing usage events
+[0m14:55:49.894717 [debug] [MainThread]: An error was encountered while trying to flush usage events
